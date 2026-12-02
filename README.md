@@ -2,13 +2,14 @@
 
 ## Overview
 
-Windows x64 C++ project organized as a Visual Studio solution. The source tree contains UI, schema/offset support, model-preview, movement, customization, and unboxer-related modules, plus a separate injector project.
+Windows x64 C++ project organized as a Visual Studio solution. The source tree contains model-preview, movement, cosmetic customization, local-spray, and unboxer-related modules, plus a separate injector project.
 
-## Architecture
+## Application components
 
-- `source/chadware2/` contains the main application modules, configuration, menu, rendering, and feature areas.
+- `source/chadware2/` contains application setup, configuration, menu, rendering, and feature modules.
+- Feature modules are grouped under `features/model_preview/`, `features/movement/`, `features/skinchanger/`, and `features/unboxer/`.
 - `source/cs2/` contains game data structures and schema-related types.
-- `source/chadware2/utils/` contains memory, pattern, schema, and offset support.
+- `source/chadware2/utils/` contains shared memory, schema, and offset support code.
 - `injector/` is a separate Visual Studio project.
 - `external/` contains bundled ImGui, JSON, and MinHook/kiero dependencies.
 - `data/` and `offsets/` contain supporting data files; `CHANGELOG.txt` records project changes.
